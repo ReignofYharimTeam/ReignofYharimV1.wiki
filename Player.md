@@ -1,1 +1,0 @@
-The player is the main character
