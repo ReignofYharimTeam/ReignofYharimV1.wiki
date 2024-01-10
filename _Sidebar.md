@@ -1,2 +1,2 @@
-something someth dialogue something test thingy 
--Jello
+Jello is the best wiki editor ever
+-Brim probably
