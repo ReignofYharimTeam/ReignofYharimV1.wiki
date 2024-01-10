@@ -3,11 +3,13 @@ Welcome to the Calamity-Reign-of-Yharim wiki!
 # Synopsis
 Calamity: Reign of Yharim is a fangame based on the Calamity Mod, focused on several core elements:
 
-	-Immersive storytelling seperate from Terraria lore
-	
-	-Immersive combat with less focus on sandbox
-	
+	-Immersive storytelling removed from Terraria lore
+
 	-Calamity lore, slightly modified to fit our changes
+
+	-Intuitive combat, with more focus on skill based mechanics
+
+	-
 	
 
 # Disclaimer
