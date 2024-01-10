@@ -1,2 +1,2 @@
-Jello is the best wiki editor ever
+Jello is the best wiki editor ever!
 -Brim probably
